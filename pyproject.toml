@@ -1,0 +1,13 @@
+[project]
+name = "waste-classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio>=6.19.0",
+    "numpy>=2.2.6",
+    "pillow>=12.2.0",
+    "scipy>=1.15.3",
+    "tensorflow>=2.21.0",
+]
