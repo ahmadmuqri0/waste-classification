@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+classification_report.txt
+confusion_matrix.png
+training_history.png
