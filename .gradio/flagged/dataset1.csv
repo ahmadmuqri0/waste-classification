@@ -1,2 +1,0 @@
-Upload Waste Image,Predictions,timestamp
-.gradio/flagged/Upload Waste Image/2243247af2fc6debf45a/Image_6.png,"{""label"": ""glass_food_jars"", ""confidences"": [{""label"": ""glass_food_jars"", ""confidence"": 0.8662109971046448}, {""label"": ""aluminum_soda_cans"", ""confidence"": 0.1182108148932457}, {""label"": ""plastic_water_bottles"", ""confidence"": 0.011852330528199673}]}",2026-06-18 14:33:28.493103
